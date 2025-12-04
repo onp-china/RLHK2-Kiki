@@ -1,0 +1,7 @@
+Training and testing:
+
+You can run the .py file with command 'python modelname-main.py', and you should replace the 'modelname' with the concrete model.
+
+Parameters:
+
+If you'd like to adjust the training episodes, you can rewrite the parameter in modelname-main.py
